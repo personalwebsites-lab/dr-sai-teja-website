@@ -938,15 +938,31 @@ button { font: inherit; }
   border-bottom: 1px solid var(--color-border);
 }
 
-/* Small video card used sparingly — the one procedure card (Mechanical
-   Thrombectomy) that gets a short looping clip instead of an icon, so
-   video stays a rare accent rather than the page's main material. */
+/* Looping clip used on several procedure/speciality cards in place of a
+   plain icon. Wrapped in .card-media-wrap, which clips its corners and
+   (on cards that need it) crops out a generator watermark — see
+   .card-media--crop-br below. */
 .card-media {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-radius: 14px;
+  display: block;
+}
+.card-media-wrap {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
   margin-bottom: 20px;
+}
+/* Some of the AI-generated clips carry a small generator watermark in the
+   bottom-right corner. Scaling the video up from its top-left corner
+   pushes that corner outward past the wrap's clipped edge, cropping it
+   off without affecting the rest of the frame. Only applied to the clips
+   that actually show the mark. */
+.card-media--crop-br {
+  transform: scale(1.06);
+  transform-origin: top left;
 }
 
 /* =========================================================
