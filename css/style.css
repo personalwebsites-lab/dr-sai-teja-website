@@ -969,3 +969,199 @@ button { font: inherit; }
    Home page teasers (shorter About / Specialities previews)
    ========================================================= */
 .section-cta { margin-top: clamp(28px, 4vw, 40px); text-align: center; }
+
+/* =========================================================
+   Procedure detail panel (Neuro Interventions page)
+   Cards with patient-education content open a shared <dialog>;
+   the "Read more" button stretches over the whole card so any
+   click on it opens the panel.
+   ========================================================= */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.speciality-card.has-detail { position: relative; display: flex; flex-direction: column; cursor: pointer; }
+.card-more {
+  margin-top: auto;
+  padding: 18px 0 2px;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 0;
+  color: var(--color-teal-light);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: gap 0.25s var(--ease);
+}
+.card-more::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card-more:focus-visible { outline: none; }
+.speciality-card.has-detail:has(.card-more:focus-visible) {
+  outline: 2px solid var(--color-teal-light);
+  outline-offset: 3px;
+}
+.speciality-card.has-detail:hover .card-more { gap: 12px; }
+
+html:has(.procedure-dialog[open]) { overflow: hidden; }
+
+.procedure-dialog {
+  width: min(100% - 32px, 760px);
+  max-height: min(88vh, 900px);
+  max-height: min(88dvh, 900px);
+  padding: 0;
+  border: 1px solid rgba(var(--color-teal-rgb), 0.3);
+  border-radius: var(--radius-lg);
+  background: var(--color-panel);
+  color: var(--color-text);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  flex-direction: column;
+}
+.procedure-dialog[open] { display: flex; animation: detail-in 0.4s var(--ease); }
+.procedure-dialog::backdrop { background: rgba(5, 4, 2, 0.72); backdrop-filter: blur(4px); animation: detail-fade 0.3s ease; }
+@keyframes detail-in { from { opacity: 0; transform: translateY(18px) scale(0.98); } to { opacity: 1; transform: none; } }
+@keyframes detail-fade { from { opacity: 0; } to { opacity: 1; } }
+
+.procedure-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px clamp(22px, 4vw, 40px) 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+.procedure-dialog-eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-teal-light);
+  margin-bottom: 8px;
+}
+.procedure-dialog-head h2 { font-size: clamp(22px, 3vw, 30px); text-wrap: balance; }
+.procedure-dialog-close {
+  flex: none;
+  width: 42px; height: 42px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+}
+.procedure-dialog-close:hover { border-color: var(--color-teal-light); background: rgba(255, 255, 255, 0.08); }
+
+.procedure-dialog-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px clamp(22px, 4vw, 40px) 32px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+.procedure-dialog-body h3 {
+  font-size: 21px;
+  margin: 30px 0 12px;
+  color: var(--color-text);
+}
+.procedure-dialog-body h4 {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-teal-light);
+  margin: 24px 0 10px;
+}
+.procedure-dialog-body > :first-child { margin-top: 24px; }
+.procedure-dialog-body p { color: var(--color-text-muted); margin-bottom: 14px; max-width: 68ch; }
+.procedure-dialog-body strong { color: var(--color-text); font-weight: 600; }
+.procedure-dialog-body .detail-lead { color: var(--color-text); font-size: 17px; }
+
+.procedure-dialog-body ul,
+.procedure-dialog-body ol { margin: 0 0 18px; padding: 0; color: var(--color-text-muted); }
+.procedure-dialog-body ul li { position: relative; padding-left: 22px; margin-bottom: 8px; }
+.procedure-dialog-body ul li::before {
+  content: "";
+  position: absolute;
+  left: 2px; top: 0.7em;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--color-teal);
+}
+.procedure-dialog-body .detail-steps { list-style: none; counter-reset: step; }
+.procedure-dialog-body .detail-steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 44px;
+  margin-bottom: 14px;
+}
+.procedure-dialog-body .detail-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0; top: 0;
+  width: 28px; height: 28px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(var(--color-teal-rgb), 0.5);
+  color: var(--color-teal-light);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* The treatment option this card is about, highlighted in the shared
+   aneurysm overview. */
+.procedure-dialog-body .detail-options li.is-current {
+  background: rgba(var(--color-teal-rgb), 0.12);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px 10px 34px;
+  margin-inline: -12px;
+  color: var(--color-text);
+}
+.procedure-dialog-body .detail-options li.is-current::before { left: 14px; top: calc(10px + 0.7em); }
+
+.procedure-dialog-body .detail-callout {
+  color: var(--color-text);
+  border-left: 3px solid var(--color-teal);
+  background: rgba(var(--color-teal-rgb), 0.08);
+  padding: 14px 18px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.procedure-dialog-body .detail-note {
+  font-size: 15px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+}
+
+.procedure-dialog-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px clamp(22px, 4vw, 40px);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-alt);
+}
+.procedure-dialog-foot p { font-size: 13px; color: var(--color-text-muted); max-width: 44ch; }
+
+@media (max-width: 620px) {
+  .procedure-dialog {
+    width: 100%;
+    max-width: 100%;
+    max-height: 92vh;
+    max-height: 92dvh;
+    margin: auto 0 0;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    border-bottom: 0;
+  }
+  .procedure-dialog-foot { flex-direction: column; align-items: stretch; padding-bottom: max(18px, env(safe-area-inset-bottom)); }
+  .procedure-dialog-foot .btn { width: 100%; }
+}

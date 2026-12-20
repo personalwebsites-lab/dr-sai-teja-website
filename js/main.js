@@ -101,6 +101,63 @@
     });
   }
 
+  // Procedure detail panel — cards with a "Read more" button open a
+  // shared <dialog> filled from that procedure's <template>. Opening a
+  // card also puts its id in the URL (e.g. #dsa), so a link to that
+  // address opens the same procedure straight away.
+  var detailDialog = document.getElementById("procedureDialog");
+  if (detailDialog && typeof detailDialog.showModal === "function") {
+    var detailTitle = document.getElementById("procedureDialogTitle");
+    var detailEyebrow = document.getElementById("procedureDialogEyebrow");
+    var detailBody = document.getElementById("procedureDialogBody");
+
+    var openDetail = function (card) {
+      var btn = card.querySelector(".card-more");
+      var tpl = document.getElementById("detail-" + btn.getAttribute("data-detail"));
+      if (!tpl) return;
+      var group = card.closest(".procedure-group");
+      var groupTitle = group && group.querySelector(".procedure-group-title");
+
+      detailTitle.textContent = card.querySelector("h3").textContent;
+      detailEyebrow.textContent = groupTitle ? groupTitle.textContent : "";
+      detailBody.replaceChildren(tpl.content.cloneNode(true));
+
+      var option = btn.getAttribute("data-option");
+      if (option) {
+        detailBody.querySelectorAll('[data-option="' + option + '"]').forEach(function (li) {
+          li.classList.add("is-current");
+        });
+      }
+
+      if (!detailDialog.open) detailDialog.showModal();
+      detailBody.scrollTop = 0;
+      if (history.replaceState) history.replaceState(null, "", "#" + card.id);
+    };
+
+    document.querySelectorAll(".speciality-card.has-detail").forEach(function (card) {
+      card.addEventListener("click", function () { openDetail(card); });
+    });
+
+    detailDialog.querySelector("[data-dialog-close]").addEventListener("click", function () {
+      detailDialog.close();
+    });
+    // A click on the dimmed backdrop lands on the <dialog> element itself.
+    detailDialog.addEventListener("click", function (e) {
+      if (e.target === detailDialog) detailDialog.close();
+    });
+    detailDialog.addEventListener("close", function () {
+      if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+    });
+
+    var openFromHash = function () {
+      var id = location.hash.slice(1);
+      var card = id && document.getElementById(id);
+      if (card && card.classList.contains("has-detail")) openDetail(card);
+    };
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
+  }
+
   if (heroVideos.length && "IntersectionObserver" in window) {
     var heroVideoObserver = new IntersectionObserver(
       function (entries) {

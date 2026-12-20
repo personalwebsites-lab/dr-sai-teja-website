@@ -95,7 +95,7 @@
         <div class="procedure-group" id="aneurysm-treatment">
           <p class="procedure-group-title">Aneurysm Treatment</p>
           <div class="card-grid">
-            <article class="speciality-card" data-reveal>
+            <article class="speciality-card has-detail" id="aneurysm-coiling" data-reveal>
               <div class="card-media-wrap">
                 <video class="card-media card-media--crop-br" autoplay muted loop playsinline poster="assets/images/aneurysm-coiling-poster.jpg">
                   <source src="assets/videos/aneurysm-coiling.mp4" type="video/mp4" />
@@ -103,21 +103,25 @@
               </div>
               <h3>Aneurysm Coiling</h3>
               <p>Minimally invasive procedure that seals an aneurysm from within to prevent rupture and protect normal brain circulation.</p>
+              <button type="button" class="card-more" data-detail="aneurysm" data-option="coiling" aria-haspopup="dialog">Read more<span class="sr-only"> about Aneurysm Coiling</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
-            <article class="speciality-card" data-reveal data-reveal-delay="1">
+            <article class="speciality-card has-detail" id="flow-diverter" data-reveal data-reveal-delay="1">
               <img class="card-media" src="assets/images/flow-diverter.jpg" alt="Flow diverter stent compared with coil embolization inside an aneurysm, illustrative rendering" loading="lazy" />
               <h3>Flow Diverter Treatment for Aneurysm</h3>
               <p>Treats complex, wide-necked aneurysms by redirecting blood flow away from the aneurysm sac while preserving the parent artery.</p>
+              <button type="button" class="card-more" data-detail="aneurysm" data-option="flow-diverter" aria-haspopup="dialog">Read more<span class="sr-only"> about Flow Diverter Treatment for Aneurysm</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
-            <article class="speciality-card" data-reveal data-reveal-delay="2">
+            <article class="speciality-card has-detail" id="assisted-coiling" data-reveal data-reveal-delay="2">
               <img class="card-media" src="assets/images/stent-balloon-coiling.jpg" alt="Stent supporting a coil mass across the neck of an aneurysm, illustrative rendering" loading="lazy" />
               <h3>Stent / Balloon Assisted Coiling</h3>
               <p>Uses a supporting stent or balloon to safely pack coils into complex aneurysms that coiling alone cannot secure.</p>
+              <button type="button" class="card-more" data-detail="aneurysm" data-option="assisted" aria-haspopup="dialog">Read more<span class="sr-only"> about Stent / Balloon Assisted Coiling</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
-            <article class="speciality-card" data-reveal>
+            <article class="speciality-card has-detail" id="intrasaccular-devices" data-reveal>
               <img class="card-media" src="assets/images/intrasaccular-devices.jpg" alt="Intrasaccular WEB device placed inside an aneurysm sac, illustrative rendering" loading="lazy" />
               <h3>Intrasaccular Devices for Aneurysm (WEB, Contour)</h3>
               <p>Seals select aneurysms from within using a single implant, without a permanent stent, preserving normal blood flow.</p>
+              <button type="button" class="card-more" data-detail="aneurysm" data-option="intrasaccular" aria-haspopup="dialog">Read more<span class="sr-only"> about Intrasaccular Devices for Aneurysm (WEB, Contour)</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
           </div>
         </div>
@@ -126,20 +130,22 @@
         <div class="procedure-group" id="stroke-care">
           <p class="procedure-group-title">Stroke &amp; Cerebrovascular Emergency Care</p>
           <div class="card-grid">
-            <article class="speciality-card" data-reveal>
+            <article class="speciality-card has-detail" id="mechanical-thrombectomy" data-reveal>
               <img class="card-media" src="assets/images/mechanical-thrombectomy.jpg" alt="Stent retriever withdrawing a clot from a large brain vessel, illustrative rendering" loading="lazy" />
               <h3>Mechanical Thrombectomy for Acute Ischemic Stroke</h3>
               <p>Emergency endovascular clot retrieval to restore blood flow in large-vessel occlusion stroke.</p>
+              <button type="button" class="card-more" data-detail="thrombectomy" aria-haspopup="dialog">Read more<span class="sr-only"> about Mechanical Thrombectomy for Acute Ischemic Stroke</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
             <article class="speciality-card" data-reveal data-reveal-delay="1">
               <img class="card-media" src="assets/images/venous-sinus-thrombectomy.jpg" alt="Clot retrieval device in a venous sinus draining the brain, illustrative rendering" loading="lazy" />
               <h3>Thrombectomy for Resistant Venous Sinus Thrombosis</h3>
               <p>Restores venous drainage in cerebral venous sinus thrombosis that has not responded to blood-thinning medication alone.</p>
             </article>
-            <article class="speciality-card" data-reveal data-reveal-delay="2">
+            <article class="speciality-card has-detail" id="dsa" data-reveal data-reveal-delay="2">
               <img class="card-media" src="assets/images/dsa-angiogram.jpg" alt="Catheter positioned within a cerebral vessel for angiographic imaging, illustrative rendering" loading="lazy" />
               <h3>Diagnostic Cerebral and Spinal Angiograms (DSA)</h3>
               <p>Detailed, real-time imaging of brain and spinal blood vessels that guides diagnosis and treatment planning.</p>
+              <button type="button" class="card-more" data-detail="dsa" aria-haspopup="dialog">Read more<span class="sr-only"> about Diagnostic Cerebral and Spinal Angiograms (DSA)</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
           </div>
         </div>
@@ -148,10 +154,11 @@
         <div class="procedure-group" id="vascular-malformations">
           <p class="procedure-group-title">Vascular Malformations &amp; Tumour Embolization</p>
           <div class="card-grid">
-            <article class="speciality-card" data-reveal>
+            <article class="speciality-card has-detail" id="cranial-malformations" data-reveal>
               <img class="card-media" src="assets/images/cranial-malformation.jpg" alt="Abnormal tangle of cranial blood vessels being treated with embolization, illustrative rendering" loading="lazy" />
               <h3>Cranial Vascular Malformations Embolization</h3>
               <p>Blocks abnormal, high-risk blood vessels in the brain to prevent bleeding and related neurological complications.</p>
+              <button type="button" class="card-more" data-detail="malformations" aria-haspopup="dialog">Read more<span class="sr-only"> about Cranial Vascular Malformations Embolization</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
             <article class="speciality-card" data-reveal data-reveal-delay="1">
               <img class="card-media" src="assets/images/spinal-malformation.jpg" alt="Abnormal tangle of blood vessels within the spinal column, illustrative rendering" loading="lazy" />
@@ -163,10 +170,11 @@
               <h3>Cranial and Spinal Tumour Embolization</h3>
               <p>Reduces a tumour&rsquo;s blood supply before surgery, making removal safer and limiting blood loss.</p>
             </article>
-            <article class="speciality-card" data-reveal>
+            <article class="speciality-card has-detail" id="mma-embolization" data-reveal>
               <span class="card-icon" data-lucide="shield" aria-hidden="true"></span>
               <h3>MMA Embolization for Chronic Subdural Hematoma</h3>
               <p>Blocks the middle meningeal artery feeding a chronic subdural hematoma, reducing the risk of it reforming.</p>
+              <button type="button" class="card-more" data-detail="mma" aria-haspopup="dialog">Read more<span class="sr-only"> about MMA Embolization for Chronic Subdural Hematoma</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
           </div>
         </div>
@@ -175,20 +183,23 @@
         <div class="procedure-group" id="stenting">
           <p class="procedure-group-title">Arterial &amp; Venous Stenting</p>
           <div class="card-grid">
-            <article class="speciality-card" data-reveal>
+            <article class="speciality-card has-detail" id="carotid-stenting" data-reveal>
               <span class="card-icon" data-lucide="waypoints" aria-hidden="true"></span>
               <h3>Carotid and Vertebral Artery Stenting</h3>
               <p>Opens narrowed carotid or vertebral arteries to restore blood flow and reduce stroke risk.</p>
+              <button type="button" class="card-more" data-detail="carotid" aria-haspopup="dialog">Read more<span class="sr-only"> about Carotid and Vertebral Artery Stenting</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
-            <article class="speciality-card" data-reveal data-reveal-delay="1">
+            <article class="speciality-card has-detail" id="intracranial-stenting" data-reveal data-reveal-delay="1">
               <span class="card-icon" data-lucide="radar" aria-hidden="true"></span>
               <h3>Intracranial Stenting</h3>
               <p>Widens narrowed arteries within the brain to restore blood flow in carefully selected patients.</p>
+              <button type="button" class="card-more" data-detail="intracranial" aria-haspopup="dialog">Read more<span class="sr-only"> about Intracranial Stenting</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
-            <article class="speciality-card" data-reveal data-reveal-delay="2">
+            <article class="speciality-card has-detail" id="venous-sinus-stenting" data-reveal data-reveal-delay="2">
               <span class="card-icon" data-lucide="gauge" aria-hidden="true"></span>
               <h3>Venous Sinus Stenting</h3>
               <p>Relieves raised intracranial pressure by opening a narrowed venous sinus, easing headaches and protecting vision.</p>
+              <button type="button" class="card-more" data-detail="venous-stenting" aria-haspopup="dialog">Read more<span class="sr-only"> about Venous Sinus Stenting</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
             </article>
           </div>
         </div>
@@ -208,6 +219,191 @@
         <a href="contact.html" class="btn btn-light">Book an Appointment</a>
       </div>
     </section>
+
+    <!-- ============ PROCEDURE DETAILS ============
+         Patient-education content for each procedure card. Each <template>
+         is cloned into the shared dialog below when its card is opened. -->
+    <template id="detail-dsa">
+      <p class="detail-lead">A DSA (digital subtraction angiogram) of the brain or spine is done to diagnose abnormalities of the blood vessels in the brain, neck or spine, and to plan treatment of brain and spinal vascular disorders.</p>
+      <p>A thin, flexible tube (catheter) is passed through a small puncture in the wrist (radial) or groin (femoral) artery under X-ray guidance. Contrast dye is injected into the arteries supplying the brain, and a rapid sequence of X-ray images captures the flow of blood through the cerebral circulation in real time.</p>
+      <p>Unlike CT or MR angiography, DSA provides dynamic information &mdash; showing the timing and direction of blood flow. This is essential for characterising aneurysms, AVMs, fistulas and other vascular lesions, and for measuring the degree of narrowing (stenosis), both before and after treatment.</p>
+
+      <h3>What&rsquo;s the need for a cerebral angiogram?</h3>
+      <p>Cerebral angiography is recommended when:</p>
+      <ul>
+        <li>A brain aneurysm has been identified and a detailed assessment of its size, shape and neck is needed for treatment planning</li>
+        <li>An AVM or dural fistula needs its blood supply and drainage characterised</li>
+        <li>The degree of narrowing or blockage of a blood vessel needs to be assessed, and stenting planned</li>
+        <li>Non-invasive imaging (CTA or MRA) has been inconclusive</li>
+        <li>Pulsatile tinnitus needs a vascular assessment</li>
+        <li>Vasculitis or other inflammatory vascular conditions need investigation</li>
+      </ul>
+
+      <h3>The procedure</h3>
+      <p>Cerebral angiography is performed in a specialist angiography suite under local anaesthesia or mild sedation, and patients remain awake throughout. The procedure takes 30&ndash;45 minutes. Spinal angiography is done under general anaesthesia.</p>
+      <ol class="detail-steps">
+        <li><strong>Access</strong> &mdash; a small needle puncture is made in the wrist (radial artery) or groin (femoral artery), and a short plastic tube (sheath) is placed in the artery.</li>
+        <li><strong>Catheterisation</strong> &mdash; a fine catheter is advanced under X-ray guidance through the aorta into each of the arteries supplying the brain in turn.</li>
+        <li><strong>Contrast injection</strong> &mdash; a small volume of contrast dye is injected while a series of X-ray images is taken. You may feel a brief warm sensation during injections.</li>
+        <li><strong>Completion</strong> &mdash; the catheter and sheath are removed, and the puncture site is compressed or closed with a small closure device. You will be asked to rest for 6&ndash;8 hours afterwards.</li>
+      </ol>
+
+      <h3>Risks</h3>
+      <p>Cerebral angiography is a safe procedure in experienced hands, but every procedure carries some risk &mdash; about 1% overall. The risks include:</p>
+      <ul>
+        <li><strong>Minor bruising or haematoma</strong> at the access site &mdash; common, and usually resolves within days</li>
+        <li><strong>Contrast allergy</strong> &mdash; rare; any relevant allergy history is reviewed in advance</li>
+        <li><strong>Stroke or TIA</strong> &mdash; approximately 0.1&ndash;0.5% risk in elective diagnostic procedures; higher in complex cases</li>
+        <li><strong>Vessel injury</strong> &mdash; rare</li>
+        <li><strong>Contrast-related kidney injury</strong> &mdash; minimised by hydration; relevant in patients with pre-existing kidney disease</li>
+      </ul>
+      <p class="detail-note">The risk of the procedure must always be weighed against the clinical value of the information obtained. We will discuss this with you in detail before proceeding.</p>
+    </template>
+
+    <template id="detail-carotid">
+      <h3>Carotid artery stenosis</h3>
+      <p class="detail-lead">Narrowing of the carotid artery in the neck is a significant cause of stroke and TIA (transient ischaemic attack).</p>
+      <p>Treatment options include carotid artery stenting (an endovascular procedure), or medical management with antiplatelet drugs and risk-factor control.</p>
+      <p class="detail-note">We assess each patient individually and recommend the most appropriate treatment.</p>
+    </template>
+
+    <template id="detail-intracranial">
+      <h3>Intracranial Atherosclerotic Disease (ICAD) &ndash; Angioplasty and Stenting</h3>
+      <p class="detail-lead">Intracranial Atherosclerotic Disease (ICAD) is the narrowing of brain arteries due to plaque buildup. It reduces blood flow to the brain and increases the risk of stroke.</p>
+      <p>Intracranial angioplasty and stenting is a minimally invasive endovascular treatment considered in carefully selected patients with severe, symptomatic narrowing of an artery &mdash; particularly those who have had recurrent ischaemic events despite optimal medical management.</p>
+      <h3>The procedure</h3>
+      <p>A microcatheter is navigated to the narrowed artery, followed by balloon angioplasty and, when appropriate, placement of a stent. This improves blood flow and reduces the risk of a recurrent stroke.</p>
+    </template>
+
+    <template id="detail-thrombectomy">
+      <h3>What is a stroke?</h3>
+      <p class="detail-lead">A stroke occurs when the blood supply to part of the brain is interrupted, and brain cells begin dying within minutes.</p>
+      <p>There are two main types:</p>
+      <ul>
+        <li><strong>Ischaemic stroke</strong> &mdash; caused by a blood clot blocking an artery; about 85% of strokes</li>
+        <li><strong>Haemorrhagic stroke</strong> &mdash; caused by a burst blood vessel</li>
+      </ul>
+      <p class="detail-callout">Stroke is a medical emergency. The faster blood flow is restored, the better the outcome &mdash; reflected in the phrase &ldquo;time is brain.&rdquo;</p>
+
+      <h3>Mechanical thrombectomy</h3>
+      <p>Mechanical thrombectomy is a minimally invasive procedure in which a neurointerventional specialist removes a blood clot from a blocked brain artery, using a catheter passed through a small puncture in the groin or wrist. Under X-ray guidance, a stent retriever or aspiration device is used to capture and withdraw the clot, restoring blood flow.</p>
+      <p>Thrombectomy is most effective when performed within 24 hours of stroke onset, depending on clinical and imaging criteria. It has transformed outcomes for patients with large-vessel occlusion stroke and is now recommended in major international guidelines.</p>
+    </template>
+
+    <template id="detail-aneurysm">
+      <h3>What is a brain aneurysm?</h3>
+      <p class="detail-lead">A brain aneurysm is an abnormal bulging or weakening of a blood vessel wall in the brain. It may remain undetected, or it may rupture and cause bleeding around the brain, known as subarachnoid haemorrhage (SAH).</p>
+
+      <h3>Symptoms</h3>
+      <p>Unruptured aneurysms often cause no symptoms, but may cause:</p>
+      <ul>
+        <li>Headache</li>
+        <li>Double vision or other visual disturbances</li>
+        <li>A drooping eyelid</li>
+      </ul>
+      <p class="detail-callout">A ruptured aneurysm typically presents with a sudden, severe headache, sometimes with vomiting, neck stiffness, seizures or loss of consciousness.</p>
+
+      <h3>Risk of rupture</h3>
+      <p>Factors known to increase the risk of rupture include:</p>
+      <ul>
+        <li><strong>Aneurysm size</strong> &mdash; larger aneurysms carry a higher risk</li>
+        <li><strong>Location</strong> &mdash; aneurysms in the posterior circulation are more prone to rupture</li>
+        <li>Increasing size on follow-up imaging</li>
+        <li>Previous rupture of another aneurysm &mdash; the risk of further rupture is raised</li>
+        <li>Family history of subarachnoid haemorrhage</li>
+        <li>Smoking and high blood pressure</li>
+        <li>Irregular aneurysm shape</li>
+      </ul>
+      <p><strong>Observation</strong> with regular follow-up imaging may be appropriate for small, low-risk unruptured aneurysms.</p>
+
+      <h3>Endovascular treatment</h3>
+      <p>Endovascular treatment is a minimally invasive alternative to open brain surgery. Through a small arterial access point, specialised catheters are navigated to the aneurysm. Treatment options include:</p>
+      <ul class="detail-options">
+        <li data-option="coiling"><strong>Coiling</strong> &mdash; filling the aneurysm with platinum coils to stop blood flowing into the sac</li>
+        <li data-option="assisted"><strong>Balloon-assisted coiling</strong> &mdash; balloon support to treat wide-necked aneurysms</li>
+        <li data-option="assisted"><strong>Stent-assisted coiling</strong> &mdash; a stent helps hold the coils within the aneurysm</li>
+        <li data-option="flow-diverter"><strong>Flow diversion</strong> &mdash; specialised stents redirect blood flow away from the aneurysm, so it gradually closes off</li>
+        <li data-option="intrasaccular"><strong>Intrasaccular devices</strong> &mdash; specialised implants placed inside selected aneurysms to seal them</li>
+        <li><strong>Surgical clipping</strong> &mdash; an open neurosurgical approach, for selected cases</li>
+      </ul>
+
+      <h3>An individualised treatment approach</h3>
+      <p>The choice of treatment depends on the aneurysm&rsquo;s size, location, shape and rupture status, as well as patient factors. The goal is to prevent rupture or rebleeding while preserving normal blood flow to the brain.</p>
+    </template>
+
+    <template id="detail-malformations">
+      <h3>Brain arteriovenous malformation (AVM)</h3>
+      <p class="detail-lead">A brain AVM is an abnormal network of blood vessels in which arteries connect directly to veins, without the normal capillary network between them.</p>
+      <p>Blood is shunted at high pressure from the arteries straight into the veins. This causes abnormal blood flow and an increased risk of bleeding in the brain.</p>
+      <h4>How does it present?</h4>
+      <p>Brain AVMs may remain silent, or present with:</p>
+      <ul>
+        <li>Seizures</li>
+        <li>Sudden, severe headache</li>
+        <li>Brain haemorrhage</li>
+        <li>Weakness, or speech or visual difficulties</li>
+      </ul>
+      <h4>Treatment and management</h4>
+      <p>Management depends on the AVM&rsquo;s size, location, vascular architecture and individual risk factors. Treatment approaches include:</p>
+      <ul>
+        <li>Endovascular embolisation</li>
+        <li>Microsurgical removal</li>
+        <li>Stereotactic radiosurgery</li>
+        <li>Combined treatment approaches</li>
+        <li>Observation with regular imaging, in selected cases</li>
+      </ul>
+      <p class="detail-note"><strong>Personalised care:</strong> every AVM needs careful evaluation and an individualised treatment plan, to reduce the risk of haemorrhage and preserve neurological function.</p>
+
+      <h3>Dural arteriovenous fistula (DAVF)</h3>
+      <p class="detail-lead">A dural arteriovenous fistula is an abnormal connection between an artery and a vein within the tough outer covering of the brain (the dura mater).</p>
+      <p>Unlike AVMs, DAVFs are usually acquired rather than present from birth. They can develop after trauma or venous thrombosis, or for unknown reasons. They most commonly occur at the transverse, sigmoid and cavernous sinuses, and are classified by their pattern of venous drainage, which determines the clinical risk and guides treatment decisions.</p>
+      <h4>Symptoms</h4>
+      <p>Symptoms depend on the location and type of DAVF. Common presentations include:</p>
+      <ul>
+        <li><strong>Pulsatile tinnitus</strong> &mdash; a rhythmic whooshing sound in the ear, often the first symptom</li>
+        <li><strong>Eye symptoms</strong> &mdash; redness, bulging of the eye (proptosis) or double vision, with cavernous sinus fistulas</li>
+        <li>Headache</li>
+        <li><strong>Haemorrhage</strong> &mdash; bleeding inside the skull, when there is cortical venous drainage (a high-risk pattern)</li>
+        <li>Cognitive decline or a focal neurological deficit, in aggressive cases</li>
+      </ul>
+      <h4>Diagnosis</h4>
+      <p>DAVFs are diagnosed using CT or MR angiography, but definitive characterisation requires a catheter digital subtraction angiogram (DSA), which gives the dynamic information needed to classify the fistula and plan treatment.</p>
+    </template>
+
+    <template id="detail-venous-stenting">
+      <h3>Idiopathic Intracranial Hypertension (IIH)</h3>
+      <p class="detail-lead">Idiopathic Intracranial Hypertension is a condition of increased cerebrospinal fluid pressure. It causes persistent headaches and visual disturbances, and can lead to permanent loss of vision.</p>
+      <p>In some patients, narrowing of the cerebral venous sinuses &mdash; particularly the transverse sinuses &mdash; contributes to raised venous pressure inside the skull.</p>
+      <h3>Venous sinus stenting</h3>
+      <p>Venous sinus stenting is a minimally invasive endovascular procedure in which a self-expanding stent is placed across the narrowed venous segment. This improves venous drainage and reduces venous pressure.</p>
+      <p>Patient selection involves detailed MR venography, catheter venography and venous pressure measurements (manometry), alongside medical management.</p>
+      <p class="detail-note">It offers an additional treatment option for carefully selected patients with IIH that has not responded to medication and who have significant venous sinus narrowing.</p>
+    </template>
+
+    <template id="detail-mma">
+      <h3>Middle Meningeal Artery (MMA) Embolisation</h3>
+      <p class="detail-lead">MMA embolisation is a minimally invasive endovascular procedure used mainly in the management of chronic subdural haematoma (SDH).</p>
+      <p>A microcatheter is navigated into the middle meningeal artery, and an embolic agent is injected to reduce the blood supply to the membranes that keep the haematoma going.</p>
+      <p>MMA embolisation helps reduce the chance of the haematoma coming back, and may reduce the need for repeat surgery in appropriately selected patients. It can be performed alongside surgical drainage, or on its own in selected cases.</p>
+    </template>
+
+    <!-- Shared reading panel for the procedure details above -->
+    <dialog class="procedure-dialog" id="procedureDialog" aria-labelledby="procedureDialogTitle">
+      <div class="procedure-dialog-head">
+        <div>
+          <p class="procedure-dialog-eyebrow" id="procedureDialogEyebrow"></p>
+          <h2 id="procedureDialogTitle"></h2>
+        </div>
+        <button type="button" class="procedure-dialog-close" data-dialog-close aria-label="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="procedure-dialog-body" id="procedureDialogBody"></div>
+      <div class="procedure-dialog-foot">
+        <p>This information is for general education and does not replace a consultation. Every patient&rsquo;s treatment is planned individually.</p>
+        <a href="contact.html" class="btn btn-primary btn-sm">Book a Consultation</a>
+      </div>
+    </dialog>
 
   </main>
 
