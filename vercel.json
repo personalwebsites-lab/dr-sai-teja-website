@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.saitejainterventionalneurologist.in" }],
+      "destination": "https://saitejainterventionalneurologist.in/:path*",
+      "permanent": true
+    }
+  ]
+}
